@@ -1,8 +1,13 @@
 import React from "react"
 import ReactDOM from "react-dom/client"
 import App from "./App.jsx"
-
 import "./index.css"
+
+import dayjs from "dayjs";
+import relativeTime from 'dayjs/plugin/relativeTime';
+import { Header } from "./components/Header.jsx";
+
+dayjs.extend(relativeTime)
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
